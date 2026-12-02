@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="tr">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Öğrenci Kayıt Sistemi</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div><small>NODE.JS • EXPRESS • MONGODB</small><h1>Öğrenci Kayıt Sistemi</h1><p>Öğrenci kayıtlarını kolayca yönet.</p></div></header>
+<main>
+<section><h2 id="formTitle">Yeni öğrenci ekle</h2><form id="form"><div class="fields">
+<label>Ad<input name="ad" required maxlength="100"></label><label>Soyad<input name="soyad" required maxlength="100"></label>
+<label>Öğrenci numarası<input name="numara" required maxlength="100"></label><label>Bölüm<input name="bolum" required maxlength="100"></label>
+</div><button id="save">Öğrenci ekle</button> <button type="button" id="cancel" hidden>Vazgeç</button></form><p id="message" role="status"></p></section>
+<section><div class="heading"><h2>Öğrenciler</h2><span id="count">0 kayıt</span></div><div class="table"><table><thead><tr><th>Numara</th><th>Ad soyad</th><th>Bölüm</th><th>İşlemler</th></tr></thead><tbody id="rows"></tbody></table></div></section>
+</main><footer>Nesne Programlama • CRUD Vize Projesi</footer><script src="app.js"></script>
+</body></html>
